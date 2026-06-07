@@ -1,0 +1,74 @@
+# Build directories
+build/
+Build/
+cmake_build/
+dist/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# IDE specific files
+.vs/
+.vscode/
+*.sln
+*.vcxproj*
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+.idea/
+*.swp
+*.swo
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+CMakeUserPresets.json
+
+# Logs
+*.log
+upload_activity.log
+upload_monitor*.log
+
+# OS specific
+Thumbs.db
+.DS_Store
+*.swp
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.orig
+
+# Visual Studio Code
+.vscode/
+.vscode-server/
+
+# CLion
+cmake-build-debug/
+cmake-build-release/
+.idea/
+
+# Dependencies
+*.a
+*.lib
+deps/
+lib/
+
+# Test outputs
+test_output/
+*.test
+
+# Compiled files
+*.exp
+*.pdb
+*.ilk
